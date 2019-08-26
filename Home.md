@@ -1,2 +1,2 @@
 Welcome to the blog wiki!
-![](github.com/brennannewton/blog/blob/master/img/electraLogoFinal.png)
+![](https://github.com/brennannewton/blog/blob/master/img/electraLogoFinal.png)
